@@ -1,0 +1,33 @@
+.search-form {
+  width: fit-content;
+  height: fit-content;
+  /* top: 432px;
+  left: 416px; */
+  opacity: 1;
+  justify-content: center;
+  position: relative;
+}
+
+.search-form__submit {
+  border-radius: 100px;
+  cursor: pointer;
+  width: 168px;
+  height: 64px;
+  background-color: #2f71e5;
+  text-align: center;
+  position: absolute;
+  right: 0;
+}
+
+.search-form__text-box {
+  border-radius: 100px;
+  width: 608px;
+  height: 64px;
+  color: #000;
+  background-color: #fff;
+  padding-left: 24px;
+}
+
+.search-form__text-box::placeholder {
+  color: #b6bcbf;
+}

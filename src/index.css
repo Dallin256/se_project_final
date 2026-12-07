@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+}
+
+button {
+  all: unset;
+  cursor: pointer;
+}
+
+form {
+  all: unset;
+}
+
+input {
+  all: unset;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url(./vendor/roboto/roboto-500.woff);
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url(./vendor/roboto/roboto-700.woff);
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Roboto-Slab";
+  src: url(./vendor/roboto/roboto-slab-700.woff);
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Roboto-Slab";
+  src: url(./vendor/roboto/roboto-slab-400-regular.woff);
+  font-weight: 700;
+}
