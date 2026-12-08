@@ -1,12 +1,21 @@
 import "./Header.css";
-import "./signIn.css";
 
-export default function Header() {
+export default function Header({ currentUser }) {
+  if (currentUser) {
+    return (
+      <div className="Header">
+        <div className="Header__title-box">NewsExplorer</div>
+        <a className="Header__home-link_signed-in">Home</a>
+        <a className="Header__saved-articles-link">Saved Articles</a>
+        <button className="Header__sign-out"></button>
+      </div>
+    );
+  }
   return (
     <div className="Header">
       <div className="Header__title-box">NewsExplorer</div>
       <a className="Header__home-link">Home</a>
-      <button className="signIn">Sign In</button>
+      <button className="Header__sign-in">Sign In</button>
     </div>
   );
 }

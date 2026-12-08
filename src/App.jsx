@@ -1,17 +1,31 @@
+//hooks & || 3rd party code
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { useState, useEffect, useContext } from "react";
 
+//component impots
 import Header from "./components/Header/Header";
 import Main from "./components/Main/Main";
+import LoginModal from "./components/LoginModal";
 
+//styling import(s)
 import "./App.css";
 
 function App() {
+  const [activeModal, setActiveModal] = useState(""); //modal state set up
+
+  //modal opening functions
+  function openSignUpModal() {
+    setActiveModal("signUp");
+  }
+
+  //app execution
   return (
     <BrowserRouter>
-      <Header></Header>
+      <Header currentUser={null}></Header>
       <Routes>
         <Route path="/" element={<Main></Main>} />
       </Routes>
+      <LoginModal />
     </BrowserRouter>
   );
 }

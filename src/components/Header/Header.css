@@ -37,3 +37,14 @@
   width: 68px;
   text-align: center;
 }
+
+.Header__sign-in {
+  width: 176px;
+  height: 48px;
+  position: absolute;
+  top: 19px;
+  right: 104px;
+  text-align: center;
+  border: 1px solid white;
+  border-radius: 100px;
+}
