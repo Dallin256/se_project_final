@@ -2,6 +2,7 @@ import "./Main.css";
 import "../../blocks/search-form.css";
 
 import phone from "../../assets/phone.png";
+import dal from "../../assets/dal.png";
 
 export default function Main() {
   return (
@@ -26,12 +27,18 @@ export default function Main() {
             type="text"
             placeholder="Enter Topic"
           />
-          <input className="search-form__submit" type="submit" />
+          <input
+            className="search-form__submit"
+            type="submit"
+            onClick={(e) => {
+              console.log(e);
+            }}
+          />
         </form>
       </div>
       <div className="Main__about">
         <div className="Main__about-author">
-          <img />
+          <img src={dal} className="Main__about-author_img" />
         </div>
         <h3 className="Main__about-title">About the Author</h3>
         <div className="Main__about-details">

@@ -1,4 +1,4 @@
-import close from "../assets/back.svg";
+import close from "../assets/x.svg";
 export default function ModalWithForm({
   title,
   body,

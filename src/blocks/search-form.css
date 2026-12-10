@@ -1,11 +1,10 @@
 .search-form {
   width: fit-content;
   height: fit-content;
-  /* top: 432px;
-  left: 416px; */
   opacity: 1;
   justify-content: center;
   position: relative;
+  pointer-events: all;
 }
 
 .search-form__submit {
@@ -17,6 +16,14 @@
   text-align: center;
   position: absolute;
   right: 0;
+}
+
+.search-form__submit:hover {
+  background-color: #347eff;
+}
+
+.search-form__submit:active {
+  background-color: #2a65cc;
 }
 
 .search-form__text-box {

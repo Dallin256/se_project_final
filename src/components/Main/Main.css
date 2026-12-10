@@ -1,7 +1,7 @@
 .Main {
   display: flex;
   flex-direction: column;
-  max-height: 576px;
+  min-height: 576px;
 }
 
 .Main__search {
@@ -14,6 +14,7 @@
   align-items: center;
   position: relative;
   min-height: 576px;
+  pointer-events: none;
 }
 
 .Main__search-titleBox {
@@ -69,6 +70,13 @@
   position: absolute;
   top: 80px;
   left: 104px;
+}
+
+.Main__about-author_img {
+  height: 464px;
+  width: 464px;
+  object-fit: cover;
+  border-radius: 100%;
 }
 
 .Main__about-title {

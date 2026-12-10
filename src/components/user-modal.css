@@ -1,4 +1,12 @@
 .user-modal {
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 480px;
+  min-height: 380px;
+  top: 207px;
+  left: 505px;
 }
 
 .user-modal_sign-in {

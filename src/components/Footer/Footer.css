@@ -1,0 +1,44 @@
+.Footer {
+  min-height: 80px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #1a1b22;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+}
+
+.Footer__copyright {
+  margin-left: 104px;
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 0px;
+  color: #b6bcbf;
+}
+
+.Footer__links {
+  display: flex;
+  margin-right: 104px;
+}
+
+.Footer__link-text {
+  margin-right: 40px;
+  cursor: pointer;
+}
+
+.Footer__link-icon {
+  margin-right: 24px;
+  cursor: pointer;
+}
+
+.Footer__link-icon_end {
+  margin-right: 0;
+}
+
+.Footer__link-icon_img {
+  width: 24px;
+  height: 24px;
+}

@@ -6,9 +6,11 @@ import { useState, useEffect, useContext } from "react";
 import Header from "./components/Header/Header";
 import Main from "./components/Main/Main";
 import LoginModal from "./components/LoginModal";
+import Footer from "./components/Footer/Footer";
 
 //styling import(s)
 import "./App.css";
+import "./components/user-modal.css";
 
 function App() {
   const [activeModal, setActiveModal] = useState(""); //modal state set up
@@ -21,11 +23,14 @@ function App() {
   //app execution
   return (
     <BrowserRouter>
-      <Header currentUser={null}></Header>
-      <Routes>
-        <Route path="/" element={<Main></Main>} />
-      </Routes>
-      <LoginModal />
+      <div className="App">
+        <Header currentUser={null} openSignUpModal={openSignUpModal} />
+        <Routes>
+          <Route path="/" element={<Main />} />
+        </Routes>
+        <Footer />
+        <div className="user-modal" />
+      </div>
     </BrowserRouter>
   );
 }
