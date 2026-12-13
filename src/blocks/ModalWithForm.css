@@ -1,0 +1,22 @@
+.ModalWithForm {
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 430px;
+  min-height: 380px;
+  top: 207px;
+  left: 505px;
+  background-color: #fff;
+  z-index: 10;
+  border: 1px solid #000;
+  border-radius: 16px;
+}
+
+.ModalWithForm__close-button {
+  position: absolute;
+  right: -46px;
+  top: -46px;
+  width: 40px;
+  height: 40px;
+}

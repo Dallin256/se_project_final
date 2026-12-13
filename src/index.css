@@ -59,3 +59,8 @@ p {
   src: url(./vendor/roboto/roboto-slab-400-regular.woff);
   font-weight: 400;
 }
+
+@font-face {
+  font-family: "Inter";
+  src: url(./vendor/inter/Inter.ttf);
+}

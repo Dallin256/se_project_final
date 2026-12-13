@@ -1,0 +1,14 @@
+.overlay {
+  min-width: 1440px;
+  min-height: 100%;
+  z-index: 5;
+  background-color: rgba(0, 0, 0, 0.55);
+  visibility: hidden;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+
+.overlay_active {
+  visibility: visible;
+}

@@ -1,21 +1,21 @@
 import close from "../assets/x.svg";
-export default function ModalWithForm({
-  title,
-  body,
-  buttonText,
-  alternateLink,
-}) {
+
+import "../blocks/ModalWithForm.css";
+import "../blocks/overlay.css";
+
+export default function ModalWithForm({ modalModifer, modalContent }) {
+  const modalClasses = ["ModalWithForm ", modalModifer]
+    .filter(Boolean)
+    .join("");
   return (
-    <div>
-      <div>
-        <h1>{title}</h1>
-        <div>{body}</div>
-        <div>
-          <button>{buttonText}</button>
-          <div>{alternateLink}</div>
-        </div>
+    <div className="overlay">
+      {" "}
+      <div className={modalClasses}>
+        <div>{modalContent}</div>
+        <button className="ModalWithForm__close-button">
+          <img src={close} />
+        </button>
       </div>
-      <img src={close} />
     </div>
   );
 }
