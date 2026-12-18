@@ -6,6 +6,7 @@ import { useState, useEffect, useContext } from "react";
 import Header from "./components/Header/Header";
 import Main from "./components/Main/Main";
 import LoginModal from "./components/LoginModal";
+import RegisterModal from "./components/RegisterModal";
 import Footer from "./components/Footer/Footer";
 
 //styling import(s)
@@ -20,16 +21,34 @@ function App() {
     setActiveModal("signUp");
   }
 
+  function openSignInModal() {
+    setActiveModal("signIn");
+  }
+
+  //all modals are set to close in one convenient function
+  function closeAllModals() {
+    setActiveModal("");
+  }
+
   //app execution
   return (
     <BrowserRouter>
       <div className="App">
-        <Header currentUser={null} openSignUpModal={openSignUpModal} />
+        <Header currentUser={null} openSignInModal={openSignInModal} />
         <Routes>
           <Route path="/" element={<Main />} />
         </Routes>
         <Footer />
-        <LoginModal />
+        <LoginModal
+          isOpen={activeModal === "signIn"}
+          closeAllModals={closeAllModals}
+          altOpen={openSignUpModal}
+        />
+        <RegisterModal
+          isOpen={activeModal === "signUp"}
+          closeAllModals={closeAllModals}
+          altOpen={openSignInModal}
+        />
       </div>
     </BrowserRouter>
   );

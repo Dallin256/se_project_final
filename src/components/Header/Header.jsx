@@ -1,6 +1,6 @@
 import "./Header.css";
 
-export default function Header({ currentUser }) {
+export default function Header({ currentUser, openSignInModal }) {
   if (currentUser) {
     return (
       <div className="Header">
@@ -15,7 +15,9 @@ export default function Header({ currentUser }) {
     <div className="Header">
       <div className="Header__title-box">NewsExplorer</div>
       <a className="Header__home-link">Home</a>
-      <button className="Header__sign-in">Sign In</button>
+      <button onClick={openSignInModal} className="Header__sign-in">
+        Sign In
+      </button>
     </div>
   );
 }

@@ -7,8 +7,16 @@
   position: fixed;
   left: 0;
   top: 0;
+  opacity: 0;
+  transition:
+    visibility 0s 0.9s,
+    opacity 0.9s ease-in-out;
 }
 
 .overlay_active {
+  opacity: 1;
   visibility: visible;
+  transition:
+    visibility 0s 0s,
+    opacity 0.9s ease-in-out;
 }

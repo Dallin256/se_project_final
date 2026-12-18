@@ -4,6 +4,8 @@
 }
 
 .user-modal__register {
+  width: 430px;
+  height: 458px;
 }
 
 .user-modal__title {

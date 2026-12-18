@@ -4,7 +4,7 @@ import "./user-modal.css";
 
 import ModalWithForm from "./ModalWithForm";
 
-export default function LoginModal() {
+export default function LoginModal({ isOpen, closeAllModals, altOpen }) {
   const { values, handleChange, handleReset } = useForm({
     email: "",
     password: "",
@@ -42,7 +42,16 @@ export default function LoginModal() {
         <button className="user-modal__button">Sign in</button>
         <div className="user-modal__bottom">
           <p>or </p>
-          <a className="user-modal__bottom-link"> Sign up</a>
+          <button
+            onClick={() => {
+              closeAllModals();
+              altOpen();
+            }}
+            className="user-modal__bottom-link"
+          >
+            {" "}
+            Sign up
+          </button>
         </div>
       </>
     );
@@ -51,6 +60,8 @@ export default function LoginModal() {
     <ModalWithForm
       modalModifer={"user-modal__signin"}
       modalContent={<LoginModalContent />}
+      isOpen={isOpen}
+      closeAllModals={closeAllModals}
     ></ModalWithForm>
   );
 }

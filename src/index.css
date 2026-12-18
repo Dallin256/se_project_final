@@ -4,7 +4,9 @@ body {
 
 button {
   all: unset;
-  cursor: pointer;
+  cursor:
+    url("./assets/Pointer.png") 0 0,
+    pointer;
 }
 
 form {

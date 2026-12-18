@@ -36,6 +36,9 @@
   border-bottom: 3px solid white;
   width: 68px;
   text-align: center;
+  cursor:
+    url("../../assets/Pointer.png") 0 0,
+    pointer;
 }
 
 .Header__sign-in {
