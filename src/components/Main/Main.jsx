@@ -1,8 +1,8 @@
 import "./Main.css";
 import "../../blocks/search-form.css";
 
-import phone from "../../assets/phone.png";
-import dal from "../../assets/dal.png";
+import phone from "../../assets/images/phone.png";
+import dal from "../../assets/images/dal.png";
 
 export default function Main() {
   return (
