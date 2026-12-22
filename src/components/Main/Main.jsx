@@ -4,6 +4,9 @@ import "../../blocks/search-form.css";
 import phone from "../../assets/images/phone.png";
 import dal from "../../assets/images/dal.png";
 
+import SearchResults from "./SearchResults";
+import { Query } from "mongoose";
+
 export default function Main() {
   return (
     <div className="Main">
@@ -21,21 +24,22 @@ export default function Main() {
             account.
           </h2>
         </div>
-        <form className="search-form">
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            console.log("g");
+          }}
+          className="search-form"
+        >
           <input
             className="search-form__text-box"
-            type="text"
+            type="search"
             placeholder="Enter Topic"
           />
-          <input
-            className="search-form__submit"
-            type="submit"
-            onClick={(e) => {
-              console.log(e);
-            }}
-          />
+          <input className="search-form__submit" type="submit" />
         </form>
       </div>
+      <SearchResults />
       <div className="Main__about">
         <div className="Main__about-author">
           <img src={dal} className="Main__about-author_img" />

@@ -43,11 +43,13 @@ function App() {
           isOpen={activeModal === "signIn"}
           closeAllModals={closeAllModals}
           altOpen={openSignUpModal}
+          activeModal={activeModal}
         />
         <RegisterModal
           isOpen={activeModal === "signUp"}
           closeAllModals={closeAllModals}
           altOpen={openSignInModal}
+          activeModal={activeModal}
         />
       </div>
     </BrowserRouter>

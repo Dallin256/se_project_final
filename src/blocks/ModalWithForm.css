@@ -6,7 +6,8 @@
   min-width: 430px;
   min-height: 380px;
   top: 207px;
-  left: 505px;
+  left: 50%;
+  transform: translate(-50%);
   background-color: #fff;
   z-index: 10;
   border: 1px solid #000;

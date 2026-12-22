@@ -4,7 +4,12 @@ import "./user-modal.css";
 
 import ModalWithForm from "./ModalWithForm";
 
-export default function LoginModal({ isOpen, closeAllModals, altOpen }) {
+export default function LoginModal({
+  isOpen,
+  closeAllModals,
+  altOpen,
+  activeModal,
+}) {
   const { values, handleChange, handleReset } = useForm({
     email: "",
     password: "",
@@ -62,6 +67,7 @@ export default function LoginModal({ isOpen, closeAllModals, altOpen }) {
       modalContent={<LoginModalContent />}
       isOpen={isOpen}
       closeAllModals={closeAllModals}
-    ></ModalWithForm>
+      activeModal={activeModal}
+    />
   );
 }

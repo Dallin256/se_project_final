@@ -4,7 +4,12 @@ import "./user-modal.css";
 
 import ModalWithForm from "./ModalWithForm";
 
-export default function RegisterModal({ isOpen, altOpen, closeAllModals }) {
+export default function RegisterModal({
+  isOpen,
+  altOpen,
+  closeAllModals,
+  activeModal,
+}) {
   const { values, handleChange, handleReset } = useForm({
     email: "",
     password: "",
@@ -74,6 +79,7 @@ export default function RegisterModal({ isOpen, altOpen, closeAllModals }) {
       modalModifer={"user-modal__register"}
       modalContent={<RegisterModalContent />}
       isOpen={isOpen}
+      activeModal={activeModal}
     />
   );
 }
